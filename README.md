@@ -1,24 +1,24 @@
-# Capitulo 1 – Contador con HTML, CSS y JavaScript
+# Capitulo 2 – Contador en React
 
-Hice un contador simple que sube cada vez que aprietas un boton. La idea era ver como funciona lo basico de HTML, CSS y JS.
+En este capitulo pase el contador del capitulo 1 a React. La idea era ver como funciona el estado y los componentes en React.
 
 ## Que hice
 
-- Cree un archivo *index.html* con la pagina y los elementos del contador
-- Le puse un poco de estilo con *CSS* para que se vea mejor
-- Use *JavaScript* para que el numero suba cuando clickeas el boton
+- Cree un proyecto con *Create React App* para tener la estructura basica.
+- Reemplace App.js con un contador que usa useState.
 
 ## Que aprendi
 
-- Como conectar HTML con CSS y JS
-- Como agarrar elementos del DOM con document.getElementById
-- Como cambiar el texto de un elemento con .innerText
-- Como usar un evento click en un boton
+- En React usamos *componentes*, y App.js es el principal.
+- El *estado* con useState permite que el contador cambie solo.
+- No necesitamos usar document.getElementById, React actualiza la interfaz solo.
+- JSX mezcla HTML y JS para hacer la interfaz mas facil de escribir.
 
-## Archivos
+## Archivos del capitulo 2
 
-- index.html – estructura
-- style.css – estilos
-- script.js – logica del contador
+- Carpeta src/ con App.js
+- Carpeta public/
+- package.json
+- README.md con lo que aprendi
 
-Esto es solo la base antes de pasar a React y luego a Next.js
+Este capitulo sirve para ver la diferencia entre una web normal y una con componentes.
