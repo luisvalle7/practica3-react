@@ -1,24 +1,16 @@
-# Capitulo 2 – Contador en React
+# Capitulo 3 – Contador en Next.js
 
-En este capitulo pase el contador del capitulo 1 a React. La idea era ver como funciona el estado y los componentes en React.
+En este capitulo pase el contador de React a Next.js. La idea era ver como funciona la carpeta app/, el enrutamiento automatico y usar 'use client' para usar estado.
 
 ## Que hice
 
-- Cree un proyecto con *Create React App* para tener la estructura basica.
-- Reemplace App.js con un contador que usa useState.
+- Cree un proyecto Next.js con npx create-next-app@latest .
+- Reemplace app/page.tsx con el contador React usando 'use client'.
+- Cree otra ruta de ejemplo app/about/page.js para probar el enrutamiento y renderizado.
 
 ## Que aprendi
 
-- En React usamos *componentes*, y App.js es el principal.
-- El *estado* con useState permite que el contador cambie solo.
-- No necesitamos usar document.getElementById, React actualiza la interfaz solo.
-- JSX mezcla HTML y JS para hacer la interfaz mas facil de escribir.
+- Cada carpeta en app/ con page.tsx es una ruta nueva.
+- 'use client' es necesario para usar estado y hooks.
+- Next.js renderiza automaticamente cada ruta y mantiene la logica del contador.
 
-## Archivos del capitulo 2
-
-- Carpeta src/ con App.js
-- Carpeta public/
-- package.json
-- README.md con lo que aprendi
-
-Este capitulo sirve para ver la diferencia entre una web normal y una con componentes.
